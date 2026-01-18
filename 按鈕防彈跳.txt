@@ -1,0 +1,6 @@
+while(digitalRead(47)==0){
+  while(digitalRead(47)==0){
+  delay(23);}
+b++;
+if(b>4) b=1;
+}
